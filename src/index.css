@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --tf-surface: #F1F8E9;
+  --tf-primary: #02695B;
+  --tf-bg: #F1F8E9;
+  --tf-text: #1C1B1F;
+  --tf-card-bg: rgba(255, 255, 255, 0.85);
+  --tf-card-border: rgba(0, 0, 0, 0.08);
+}
+
+.dark {
+  --tf-surface: #121212;
+  --tf-primary: #4DB6AC;
+  --tf-bg: #121212;
+  --tf-text: #E0E0E0;
+  --tf-card-bg: rgba(30, 30, 30, 0.85);
+  --tf-card-border: rgba(255, 255, 255, 0.08);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--tf-bg);
+  color: var(--tf-text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--tf-text);
+  opacity: 0.3;
+  border-radius: 4px;
+  min-height: 30px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--tf-primary);
+  opacity: 0.6;
+}
+
+/* Firefox scrollbar (fallback) */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(128, 128, 128, 0.4) transparent;
+}
